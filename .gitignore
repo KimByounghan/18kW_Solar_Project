@@ -1,0 +1,22 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# QGIS
+*.qgz~
+*.qgs~
+*.autosave
+
+# GeoPackage Temporary
+*.gpkg-wal
+*.gpkg-shm
+
+# Python
+__pycache__/
+*.pyc
+
+# Backup
+09_Backup/
+
+# Archive
+99_Archive/
